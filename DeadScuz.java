@@ -14,9 +14,9 @@ import robocode.ScannedRobotEvent;
 import robocode.util.Utils;
 
 /**
- * DeadScuz1 - plain Robot 
+ * DeadScuz - Robot Robocode
  *
- * DeadScuz1
+ * DeadScuz
  *  |- movement : perpendicular strafing, onHitWall (wall smoothing)
  *  |- defending: onHitByBullet -> energy < 50 ? Defend2 : Defend1
  *  |               Defend1 = perpendicular evasion
